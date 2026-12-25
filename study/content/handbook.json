@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "handbook",
+  "sourceTitle": "Employee Handbook Final.pdf",
+  "pageCount": 68,
+  "verified": true,
+  "lessons": [
+    {
+      "id": "h01",
+      "sourceId": "handbook",
+      "title": "Welcome to Gamma",
+      "pages": "1–2",
+      "summary": "The handbook’s introduction and purpose.",
+      "sections": [
+        {
+          "heading": "Our workplace",
+          "body": "Welcome to Gamma Pizzakraft Lanka, the Pizza Hut and Taco Bell master franchisee in Sri Lanka.",
+          "keyPoints": [
+            "The company emphasizes excellence, innovation and customer satisfaction.",
+            "Teamwork, integrity and innovation are central to its culture.",
+            "Understand the company journey, values, goals and standards."
+          ],
+          "memoryTip": "Remember: People • Values • Service."
+        }
+      ],
+      "art": "history"
+    },
+    {
+      "id": "h02",
+      "sourceId": "handbook",
+      "title": "Gamma Journey & Community",
+      "pages": "5–6",
+      "summary": "Learn the company milestones described in the handbook.",
+      "sections": [
+        {
+          "heading": "The growth story",
+          "body": "The first Sri Lankan Pizza Hut opened at Union Place in November 1993. The 100th outlet opened in October 2022.",
+          "keyPoints": [
+            "The 100th Pizza Hut was at Getuwana, Kurunegala.",
+            "Continuing restaurant growth and employment.",
+            "It highlights an inclusive workplace and support for local communities."
+          ],
+          "memoryTip": "Timeline: 1993 first outlet → 2022 hundredth outlet."
+        },
+        {
+          "heading": "Culture and service",
+          "body": "Maintain high service, inclusion, safety and employee development standards.",
+          "keyPoints": [
+            "Care for customers.",
+            "Respect employees.",
+            "Support communities."
+          ],
+          "memoryTip": "Remember the company's growth milestones."
+        }
+      ],
+      "art": "history"
+    },
+    {
+      "id": "h03",
+      "sourceId": "handbook",
+      "title": "Gamma Strategy House",
+      "pages": "7",
+      "summary": "Understand purpose, vision, mission and enablers.",
+      "sections": [
+        {
+          "heading": "The strategic house",
+          "body": "The Strategy House illustration has a purpose roof, vision, mission, long-term goals and operational enablers.",
+          "keyPoints": [
+            "Purpose: deliver delightful experiences to stakeholders in the QSR space.",
+            "Vision: continue to be the biggest QSR operator in Sri Lanka while expanding into multiple brands and territories.",
+            "Mission: growth through strategic investment, best-in-class products and experiences, while fostering happy people and social responsibility."
+          ],
+          "memoryTip": "House: Purpose → Vision → Mission → Goals → Enablers."
+        },
+        {
+          "heading": "Enablers",
+          "body": "The diagram lists six strategic enablers.",
+          "keyPoints": [
+            "Values",
+            "Leadership",
+            "People",
+            "Technology",
+            "Sustainability",
+            "Processes"
+          ],
+          "memoryTip": "Six foundations support the whole house."
+        }
+      ],
+      "art": "values"
+    },
+    {
+      "id": "h04",
+      "sourceId": "handbook",
+      "title": "RIIT & Gamma Policies",
+      "pages": "8, 10–11",
+      "summary": "The four values and the purpose of policy.",
+      "sections": [
+        {
+          "heading": "Respect, Integrity, Innovation, Teamwork",
+          "body": "Gamma's four values are Respect, Integrity, Innovation and Teamwork.",
+          "keyPoints": [
+            "Respect — mutual understanding.",
+            "Integrity — a moral compass.",
+            "Innovation — continuous improvement.",
+            "Teamwork — play as one."
+          ],
+          "memoryTip": "RIIT is the shared values mnemonic."
+        },
+        {
+          "heading": "Eight key Gamma policies",
+          "body": "Gamma policies guide decision-making and actions consistently, transparently and accountably.",
+          "keyPoints": [
+            "Gamma Way of Working",
+            "Ethical Behavior",
+            "Conflict of Interest",
+            "Harassment, Bullying and Discrimination Prevention",
+            "Whistle Blower",
+            "IT User Acceptance",
+            "Social Media",
+            "Service Charge Distribution"
+          ],
+          "memoryTip": "The detailed values and policies are in the separate policy lessons."
+        }
+      ],
+      "art": "riit"
+    },
+    {
+      "id": "h05",
+      "sourceId": "handbook",
+      "title": "Salary, Overtime & Shifts",
+      "pages": "12–13",
+      "summary": "Learn the salary and overtime categories in this handbook edition.",
+      "sections": [
+        {
+          "heading": "Salary components",
+          "body": "Employees receive only basic salary in the first month; other components apply from the second month onward.",
+          "keyPoints": [
+            "Basic salary",
+            "Overtime",
+            "Service charge",
+            "Shift and productivity incentives",
+            "Order value, other allowances"
+          ],
+          "memoryTip": "Payment conditions depend on role and company policy."
+        },
+        {
+          "heading": "Overtime types",
+          "body": "Four types of overtime.",
+          "keyPoints": [
+            "Normal OT: work beyond standard hours.",
+            "Poya OT: overtime on a Poya holiday.",
+            "Statutory OT: work on recognized statutory holidays.",
+            "Off Day OT: work on a scheduled day off."
+          ],
+          "memoryTip": "Normal • Poya • Statutory • Off Day."
+        },
+        {
+          "heading": "Service charge / shift incentive",
+          "body": "Service charge and shift incentive depend on days worked. The BIA outlet has separate day and night shift incentives.",
+          "keyPoints": [
+            "Follow the current HR terms and payroll policy for actual entitlements."
+          ],
+          "memoryTip": "For payroll questions, check the latest People & Culture documents."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h06",
+      "sourceId": "handbook",
+      "title": "Productivity Incentive & Bonuses",
+      "pages": "14–16",
+      "summary": "Understand the handbook’s illustrative bonus structure.",
+      "sections": [
+        {
+          "heading": "Sales achievement tiers",
+          "body": "Productivity incentives are linked to monthly outlet sales achievement.",
+          "keyPoints": [
+            "Below 100%: none in the table",
+            "100%–109%: 10%",
+            "110%–119%: 20%",
+            "120% and above: 30%"
+          ],
+          "memoryTip": "Verify current incentive rules with People & Culture."
+        },
+        {
+          "heading": "Bonus types",
+          "body": "Annual or bi-annual, quarterly and bold-goal bonus categories.",
+          "keyPoints": [
+            "Annual and bi-annual bonuses for eligible grades.",
+            "Quarterly bonuses for Grade 8 under stated eligibility conditions.",
+            "Bold Goal bonus based on quarterly sales achievements and management declaration."
+          ],
+          "memoryTip": "Eligibility, cutoff dates and attendance rules matter."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h07",
+      "sourceId": "handbook",
+      "title": "Working Hours & Leave",
+      "pages": "17",
+      "summary": "Read the working-hour and leave summary.",
+      "sections": [
+        {
+          "heading": "Working-hour table",
+          "body": "Working hours and off days differ for regular crew and Pizza Hut BIA crew.",
+          "keyPoints": [
+            "Regular crew: 9 hours; 8 off days.",
+            "BIA crew: 12 hours; 12 off days."
+          ],
+          "memoryTip": "Confirm current work arrangements with People & Culture."
+        },
+        {
+          "heading": "Leave categories",
+          "body": "Casual, annual and medical leave.",
+          "keyPoints": [
+            "Casual leave",
+            "Annual leave",
+            "Medical leave"
+          ],
+          "memoryTip": "Check current People & Culture policies and Sri Lankan law for present entitlements."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h08",
+      "sourceId": "handbook",
+      "title": "Resignation, Gratuity, EPF & ETF",
+      "pages": "18–19",
+      "summary": "Employment exit and statutory-payment basics.",
+      "sections": [
+        {
+          "heading": "Resignation and clearance",
+          "body": "Resignation requires one month's notice and completion of the clearance procedure.",
+          "keyPoints": [
+            "Submit a resignation letter.",
+            "Hand over required clearance forms.",
+            "Complete the clearance process before final settlement."
+          ],
+          "memoryTip": "Follow updated HR instructions if procedures have changed."
+        },
+        {
+          "heading": "Gratuity formula",
+          "body": "Gratuity example: (last month's salary ÷ 2) × completed years of service.",
+          "keyPoints": [
+            "Example shown: LKR 100,000 monthly salary and 10 years = LKR 500,000."
+          ],
+          "memoryTip": "Confirm individual eligibility and calculations with People & Culture."
+        },
+        {
+          "heading": "EPF and ETF",
+          "body": "EPF and ETF contributions.",
+          "keyPoints": [
+            "EPF: employer 12% and employee 8% of EPF/ETF-liable salary.",
+            "ETF: employer 3%; employee 0%."
+          ],
+          "memoryTip": "EPF = employer 12% + employee 8%; ETF = employer 3%."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h09",
+      "sourceId": "handbook",
+      "title": "Employee Welfare & Education",
+      "pages": "20–21",
+      "summary": "Understand the employee support categories.",
+      "sections": [
+        {
+          "heading": "Welfare support",
+          "body": "Birthday, wedding and childbirth assistance.",
+          "keyPoints": [
+            "Birthday gift / voucher",
+            "Wedding gift",
+            "Child-birth assistance"
+          ],
+          "memoryTip": "Check eligibility and amounts with People & Culture."
+        },
+        {
+          "heading": "Scholarships and study",
+          "body": "Education support categories include:",
+          "keyPoints": [
+            "Grade 5 scholarship exam",
+            "GCE O/L and A/L exam achievements",
+            "University support",
+            "Foreign scholarship",
+            "Annual gift for children"
+          ],
+          "memoryTip": "Different schemes require supporting documents."
+        },
+        {
+          "heading": "Financial assistance",
+          "body": "Emergency loans, gratuity-based loans and the benevolent fund.",
+          "keyPoints": [
+            "Emergency loan types based on tenure.",
+            "Gratuity against loan.",
+            "Assistance for death, medical care and disaster recovery."
+          ],
+          "memoryTip": "Eligibility and documentation are scheme-dependent."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h10",
+      "sourceId": "handbook",
+      "title": "Medical & Accident Benefits",
+      "pages": "22",
+      "summary": "What employee coverage categories are listed.",
+      "sections": [
+        {
+          "heading": "Medical scheme",
+          "body": "Medical coverage categories include surgical and hospitalization, critical illness, life and annuity cover.",
+          "keyPoints": [
+            "Six months of service are described for certain medical coverage.",
+            "Executive-level and other categories may differ.",
+            "Claims require supporting documentation."
+          ],
+          "memoryTip": "Confirm current insurance coverage with People & Culture."
+        },
+        {
+          "heading": "Accident cover",
+          "body": "Accident cover applies from joining date, with defined reporting responsibilities.",
+          "keyPoints": [
+            "Report incidents to the manager.",
+            "Use the company’s incident reporting procedure.",
+            "Follow the current insurance instructions."
+          ],
+          "memoryTip": "Report early and keep records."
+        }
+      ],
+      "art": "safety"
+    },
+    {
+      "id": "h11",
+      "sourceId": "handbook",
+      "title": "Health & Safety at Work",
+      "pages": "23",
+      "summary": "A safe, healthy workplace is everyone’s responsibility.",
+      "sections": [
+        {
+          "heading": "Workplace safety",
+          "body": "Follow safety guidelines, use personal protective equipment when required, and report hazards.",
+          "keyPoints": [
+            "Follow safe procedures and workplace safety drills.",
+            "Use appropriate personal protective equipment.",
+            "Report unsafe conditions or accidents promptly.",
+            "Take part in safety training."
+          ],
+          "memoryTip": "Spot hazard → make safe → report through the approved channel."
+        }
+      ],
+      "art": "safety"
+    },
+    {
+      "id": "h12",
+      "sourceId": "handbook",
+      "title": "Grievance Procedure",
+      "pages": "24",
+      "summary": "How concerns can be raised and reviewed.",
+      "sections": [
+        {
+          "heading": "Raising a grievance",
+          "body": "Raise work-related or personal concerns and seek fair resolution.",
+          "keyPoints": [
+            "Talk to your supervisor or manager first.",
+            "Follow the formal escalation process.",
+            "The escalation chart includes RGM/line manager, market/general management and People & Culture."
+          ],
+          "memoryTip": "Start with the appropriate manager and follow the formal process."
+        },
+        {
+          "heading": "Escalation timing",
+          "body": "The flowchart mentions follow-up periods as part of the escalation route.",
+          "keyPoints": [
+            "Refer to the actual grievance procedure for deadlines and forms."
+          ],
+          "memoryTip": "Respect privacy and document concerns appropriately."
+        }
+      ],
+      "art": "policy"
+    },
+    {
+      "id": "h13",
+      "sourceId": "handbook",
+      "title": "Disciplinary Procedure",
+      "pages": "25",
+      "summary": "The main procedural stages named in the handbook.",
+      "sections": [
+        {
+          "heading": "Six process steps",
+          "body": "Six stages of the disciplinary process.",
+          "keyPoints": [
+            "1. Preliminary investigation",
+            "2. Suspension from work where needed in serious misconduct cases",
+            "3. Show Cause Letter",
+            "4. Employee Letter of Explanation",
+            "5. Domestic Inquiry, if necessary",
+            "6. Warning / Punishment depending on findings"
+          ],
+          "memoryTip": "Investigate → Explain → Hear → Decide."
+        },
+        {
+          "heading": "Why the process exists",
+          "body": "A formal process supports fairness, respect and professional standards.",
+          "keyPoints": [
+            "Follow current company procedures and applicable law."
+          ],
+          "memoryTip": "Fair process is important for everyone."
+        }
+      ],
+      "art": "policy"
+    },
+    {
+      "id": "h14",
+      "sourceId": "handbook",
+      "title": "Social Responsibility & Inclusion",
+      "pages": "26–30",
+      "summary": "CSR, community and inclusion initiatives.",
+      "sections": [
+        {
+          "heading": "CSR aims",
+          "body": "Support society and pursue sustainable development goals.",
+          "keyPoints": [
+            "Good health and wellbeing",
+            "Quality education",
+            "Clean water and sanitation",
+            "Decent work, reduced inequalities and partnerships"
+          ],
+          "memoryTip": "People • Community • Environment."
+        },
+        {
+          "heading": "Highlighted projects",
+          "body": "Community and inclusion initiatives.",
+          "keyPoints": [
+            "Persons with Disabilities inclusion",
+            "An Equal Slice for Everyone",
+            "Adopt an Ambulance",
+            "Adopt a Beach",
+            "Pink Alert breast-cancer awareness",
+            "Clean Currents Campaign"
+          ],
+          "memoryTip": "Remember the six community projects."
+        }
+      ],
+      "art": "values"
+    },
+    {
+      "id": "h15",
+      "sourceId": "handbook",
+      "title": "Pizza Hut History, Mission & Outlet Types",
+      "pages": "32–40",
+      "summary": "The training section revisits the brands and outlet formats.",
+      "sections": [
+        {
+          "heading": "Brand overview",
+          "body": "Gamma and Yum brand relationship and Pizza Hut history.",
+          "keyPoints": [
+            "Pizza Hut: Frank and Dan Carney, first outlet 1958.",
+            "Pizza Hut Sri Lanka started at Union Place in 1993.",
+            "Mission graphic: make it easier for everyone to get a better pizza."
+          ],
+          "memoryTip": "Remember the company milestones."
+        },
+        {
+          "heading": "Outlet formats",
+          "body": "Four Pizza Hut outlet formats.",
+          "keyPoints": [
+            "RBD — Restaurant Based Delivery",
+            "RR — Red Roof",
+            "DELCO — Delivery/Carryout",
+            "FCD — Fast Casual Delco"
+          ],
+          "memoryTip": "See the Operations Training lessons for each outlet’s specific service journey."
+        }
+      ],
+      "art": "history"
+    },
+    {
+      "id": "h16",
+      "sourceId": "handbook",
+      "title": "Guest Service: Moments of Truth",
+      "pages": "41–43",
+      "summary": "Service sequences also appear in the handbook.",
+      "sections": [
+        {
+          "heading": "Formats and sequences",
+          "body": "DELCO and RBD have ten moments, FCD has six, and takeaway has five; use Team of Two for guest concerns.",
+          "keyPoints": [
+            "DELCO: greet → guide → order → seat → drinks → starters → main course → additions → bill → thank.",
+            "FCD: greet → order → seat → serve → satisfaction → thank.",
+            "Takeaway: greet → counter → order → deliver → thank."
+          ],
+          "memoryTip": "Practice one sequence at a time."
+        },
+        {
+          "heading": "Safety at work",
+          "body": "Four accident prevention rules.",
+          "keyPoints": [
+            "Clean up after yourself.",
+            "Respect equipment.",
+            "Use items as intended.",
+            "Lift heavy items correctly."
+          ],
+          "memoryTip": "Teamwork and safety belong together."
+        }
+      ],
+      "art": "service"
+    },
+    {
+      "id": "h17",
+      "sourceId": "handbook",
+      "title": "Grooming & Training Standards",
+      "pages": "44–45",
+      "summary": "Professional presentation and daily service.",
+      "sections": [
+        {
+          "heading": "Grooming basics",
+          "body": "A neat, clean uniform builds guest confidence and supports CHAMPS cleanliness.",
+          "keyPoints": [
+            "Maintain the approved uniform.",
+            "Observe current grooming and hygiene policy.",
+            "Keep hands and working areas clean."
+          ],
+          "memoryTip": "Grooming is a service standard, not just appearance."
+        },
+        {
+          "heading": "Training and development",
+          "body": "Training and development includes Pizza Hut and Taco Bell standards.",
+          "keyPoints": [
+            "Use current operational and training guides for updated requirements.",
+            "Learn the standard figures and procedures."
+          ],
+          "memoryTip": "Learn → practise → improve."
+        }
+      ],
+      "art": "handbook"
+    },
+    {
+      "id": "h18",
+      "sourceId": "handbook",
+      "title": "Making a Pizza: Five Stages",
+      "pages": "46",
+      "summary": "Visual sequence for pizza assembly.",
+      "sections": [
+        {
+          "heading": "Pizza-making sequence",
+          "body": "Five stages of making a pizza.",
+          "keyPoints": [
+            "1. Base sauce",
+            "2. Cheese",
+            "3. Toppings",
+            "4. Into the oven",
+            "5. A perfect pizza"
+          ],
+          "memoryTip": "Remember: sauce → cheese → toppings → bake → serve. Actual recipes and safe cooking temperatures must follow the current SOP."
+        }
+      ],
+      "art": "food"
+    },
+    {
+      "id": "h19",
+      "sourceId": "handbook",
+      "title": "Making a Taco: Five Stages",
+      "pages": "47",
+      "summary": "Visual sequence for taco assembly.",
+      "sections": [
+        {
+          "heading": "Taco-making sequence",
+          "body": "Five stages of making a taco.",
+          "keyPoints": [
+            "1. Taco shell",
+            "2. Protein",
+            "3. Sauce",
+            "4. Cold filling",
+            "5. A perfect taco"
+          ],
+          "memoryTip": "Remember shell → protein → sauce → cold filling → serve. Use the current approved recipes."
+        }
+      ],
+      "art": "food"
+    },
+    {
+      "id": "h20",
+      "sourceId": "handbook",
+      "title": "CHAMPS, H2OP & Customer WOW",
+      "pages": "48–50",
+      "summary": "Customer-service culture in pictures.",
+      "sections": [
+        {
+          "heading": "CHAMPS",
+          "body": "Six dimensions of customer expectations.",
+          "keyPoints": [
+            "Cleanliness",
+            "Hospitality",
+            "Accuracy",
+            "Maintenance",
+            "Product Quality",
+            "Speed of Service"
+          ],
+          "memoryTip": "One word per letter: C-H-A-M-P-S."
+        },
+        {
+          "heading": "H2OP",
+          "body": "The four H2OP behaviours.",
+          "keyPoints": [
+            "Hustle: speed in every transaction and shift",
+            "Hospitality: friendly, fun experiences and customer satisfaction",
+            "Own the Zone: be the best in your area",
+            "Passion for Product: make food you would be proud to serve your family"
+          ],
+          "memoryTip": "Hustle • Hospitality • Own the Zone • Passion for Product."
+        },
+        {
+          "heading": "Five Golden Rules",
+          "body": "The Customer WOW illustration reinforces:",
+          "keyPoints": [
+            "Never let a customer leave unhappy.",
+            "Treat customers as you want to be treated.",
+            "Solve problems before they become complaints.",
+            "Never argue with customers.",
+            "Never blame team members."
+          ],
+          "memoryTip": "WOW = resolve concerns before the guest leaves."
+        }
+      ],
+      "art": "service"
+    },
+    {
+      "id": "h21",
+      "sourceId": "handbook",
+      "title": "BLAST: Guest Complaint Recovery",
+      "pages": "51",
+      "summary": "Illustrated way to handle customer complaints.",
+      "sections": [
+        {
+          "heading": "The five letters",
+          "body": "BLAST is the five-step approach to guest complaint recovery.",
+          "keyPoints": [
+            "B — Believe",
+            "L — Listen",
+            "A — Apologise",
+            "S — Satisfy",
+            "T — Thank"
+          ],
+          "memoryTip": "BLAST is for listening and resolving, not debating."
+        }
+      ],
+      "art": "service"
+    },
+    {
+      "id": "h22",
+      "sourceId": "handbook",
+      "title": "Food Safety & Handwashing",
+      "pages": "52–56",
+      "summary": "Six-step illustrated handwashing and five food-safety rules.",
+      "sections": [
+        {
+          "heading": "Five rules",
+          "body": "Follow the five food safety rules.",
+          "keyPoints": [
+            "Wash hands often.",
+            "Sanitize food-contact areas.",
+            "Date, rotate and eliminate.",
+            "Keep food out of the temperature danger zone.",
+            "Stay home when sick and inform the manager."
+          ],
+          "memoryTip": "Hands → Surfaces → Rotation → Temperature → Health."
+        },
+        {
+          "heading": "Six handwashing steps",
+          "body": "Six easy steps to wash your hands.",
+          "keyPoints": [
+            "1. Wet your hands till elbow with warm water.",
+            "2. Apply antibacterial soap (Clean & Soft AB).",
+            "3. Lather hands till elbows for 20 seconds.",
+            "4. Wash soap away.",
+            "5. Dry hands using a disposable towel.",
+            "6. Apply hand sanitizer (P3 Manodes)."
+          ],
+          "memoryTip": "20-second lather is the centerpiece of the illustrated procedure."
+        },
+        {
+          "heading": "Temperature and rotation diagram",
+          "body": "Keep food out of the danger zone between 5°C and 65°C. Date, rotate and eliminate.",
+          "keyPoints": [
+            "Always keep cold food below 5°C.",
+            "Always keep hot food above 65°C.",
+            "Date all food, follow first in first out (FIFO), and discard items out of shelf life."
+          ],
+          "memoryTip": "Keep food outside the danger zone and follow the current approved food-safety SOP."
+        }
+      ],
+      "art": "safety"
+    },
+    {
+      "id": "h23",
+      "sourceId": "handbook",
+      "title": "Four Accident Prevention Rules",
+      "pages": "58–60",
+      "summary": "Safe equipment and lifting practices.",
+      "sections": [
+        {
+          "heading": "The four rules",
+          "body": "The four accident prevention rules.",
+          "keyPoints": [
+            "Clean up after yourself.",
+            "Use things as intended.",
+            "Respect the equipment.",
+            "Lift properly."
+          ],
+          "memoryTip": "C-U-R-L: Clean, Use, Respect, Lift."
+        },
+        {
+          "heading": "Examples",
+          "body": "Everyday safe handling practices.",
+          "keyPoints": [
+            "Clean spills immediately and display caution signs.",
+            "Use the correct tools; do not improvise with sharp objects.",
+            "Follow operating procedures and servicing schedules.",
+            "Lift using bent knees, straight back, and help when needed."
+          ],
+          "memoryTip": "Spot, prevent, and report hazards."
+        }
+      ],
+      "art": "safety"
+    },
+    {
+      "id": "h24",
+      "sourceId": "handbook",
+      "title": "Fire Safety: Triangle & PASS",
+      "pages": "61–66",
+      "summary": "The three fire elements and extinguisher sequence.",
+      "sections": [
+        {
+          "heading": "Three fire elements",
+          "body": "Three elements of the fire triangle.",
+          "keyPoints": [
+            "Heat",
+            "Fuel",
+            "Oxygen"
+          ],
+          "memoryTip": "Removing one element can stop the fire."
+        },
+        {
+          "heading": "PASS method",
+          "body": "The four PASS actions.",
+          "keyPoints": [
+            "P — Pull the safety pin.",
+            "A — Aim at the base of the fire.",
+            "S — Squeeze the handle.",
+            "S — Sweep side to side."
+          ],
+          "memoryTip": "PASS → Pull • Aim • Squeeze • Sweep."
+        },
+        {
+          "heading": "When fire occurs",
+          "body": "Stay calm, alert the manager, use an extinguisher only if safe, and contact emergency responders.",
+          "keyPoints": [
+            "Prioritize safe evacuation and follow your emergency action plan.",
+            "Do not fight a fire if untrained or if escape is unsafe."
+          ],
+          "memoryTip": "Safety of people comes first."
+        }
+      ],
+      "art": "safety"
+    },
+    {
+      "id": "h25",
+      "sourceId": "handbook",
+      "title": "First Aid: The Three Ps",
+      "pages": "67",
+      "summary": "First-aid goals in the final training diagram.",
+      "sections": [
+        {
+          "heading": "The 3Ps",
+          "body": "The first-aid triangle lists three goals.",
+          "keyPoints": [
+            "Preserve life.",
+            "Prevent the condition getting worse.",
+            "Promote recovery."
+          ],
+          "memoryTip": "P-P-P. Call for qualified help and follow the outlet emergency plan."
+        }
+      ],
+      "art": "safety"
+    }
+  ],
+  "notes": "Scanned source; lessons cover verified handbook sections and cite printed PDF page numbers. Employment policies and numerical standards may change; refer to current workplace policies."
+}
